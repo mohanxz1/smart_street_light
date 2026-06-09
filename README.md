@@ -19,6 +19,10 @@ An Arduino-based smart street light prototype that uses an LDR for ambient light
 - 3 current-limiting resistors
 - Breadboard and jumper wires
 
+## Hardware Photos
+
+Reference photos for the build are included in the `Hardware Photos` folder.
+
 ## Pin Mapping
 
 - LDR -> A0

@@ -50,7 +50,7 @@ You can adjust these values in the sketch:
 
 ## Uploading to Arduino
 
-1. Open `smart_street_light.ino` in Arduino IDE.
+1. Open `smart_street_light.cpp` in your editor or import the logic into an Arduino sketch.
 2. Select the correct board and COM port.
 3. Upload the sketch.
 4. Open Serial Monitor at 9600 baud to view sensor readings.
